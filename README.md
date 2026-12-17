@@ -1,5 +1,7 @@
 # Gun Asset Test · Asset Review Studio
 
+[Open the live studio](https://owningturtle287.github.io/Gun-asset-test/) · [Verified GitHub Pages deployment](https://github.com/Owningturtle287/Gun-asset-test/actions/runs/50124752353)
+
 An installable WebGL 2 studio for browser-based art review. This first release includes an original nonfunctional scanner prop, a neutral studio, and a cobblestone courtyard inspired by warm directional sunlight and cool shaded facades. It is not a firearm training simulator and does not reproduce a real firearm. The source references are not part of this repository.
 
 ## Run locally
