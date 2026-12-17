@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Gun Asset Test | Asset Review Studio",
+  "short_name": "Asset Studio",
+  "description": "An installable browser studio for reviewing 3D art assets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101416",
+  "theme_color": "#101416",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
